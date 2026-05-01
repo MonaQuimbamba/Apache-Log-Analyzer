@@ -1,0 +1,84 @@
+.sectionTitle {
+  font-size: 10px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 10px;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 0.5px solid var(--border);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.table thead th {
+  background: var(--surface2);
+  color: var(--muted);
+  font-weight: 500;
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 0.5px solid var(--border);
+  white-space: nowrap;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.row {
+  border-bottom: 0.5px solid var(--border);
+  transition: background 0.1s;
+}
+
+.row:hover {
+  background: var(--surface);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row td {
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+
+.rateWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 80px;
+}
+
+.rateBar {
+  flex: 1;
+  height: 4px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.rateFill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+
+.types {
+  font-size: 11px;
+  color: var(--muted);
+  max-width: 200px;
+}
+
+.uaCell {
+  max-width: 400px;
+  word-break: break-all;
+  color: var(--muted);
+  font-size: 11px;
+}

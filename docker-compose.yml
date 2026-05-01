@@ -1,0 +1,17 @@
+# Legacy `docker-compose` (v1.x) needs an explicit version. Use `docker compose` (v2) if you can.
+version: "3.3"
+
+services:
+  apache-log-analyzer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: apache-log-analyzer
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f8fa;
+  --surface: #ffffff;
+  --surface2: #eff2f5;
+  --border: #d1d9e0;
+  --text: #1f2328;
+  --muted: #656d76;
+  --accent: #0969da;
+  --danger: #cf222e;
+  --warn: #9a6700;
+  --success: #1a7f37;
+  --purple: #8250df;
+  --row-selected: #ddf4ff;
+  --overlay-scrim: rgba(31, 35, 40, 0.45);
+  --font: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'Courier New', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 13px;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
